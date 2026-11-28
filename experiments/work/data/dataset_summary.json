@@ -1,0 +1,62 @@
+{
+  "n_tiles": 618,
+  "spatial_split": {
+    "train": 308,
+    "val": 94,
+    "unused_buffer": 82,
+    "test": 94,
+    "test_geo": 40
+  },
+  "spatial_split_per_scene": {
+    "T20LMP_20200818": {
+      "train": 143,
+      "test": 48,
+      "unused_buffer": 39,
+      "val": 47
+    },
+    "T20LQN_20200202": {
+      "val": 8,
+      "test": 7,
+      "unused_buffer": 4,
+      "train": 21
+    },
+    "T20LQN_20200217": {
+      "train": 95,
+      "val": 17,
+      "unused_buffer": 23,
+      "test": 17
+    },
+    "T20NQG_20200111": {
+      "train": 49,
+      "val": 22,
+      "unused_buffer": 16,
+      "test": 22
+    },
+    "T21LUH_20200115": {
+      "test_geo": 40
+    }
+  },
+  "official_split": {
+    "train": 498,
+    "val": 100,
+    "test": 20
+  },
+  "double_labelled_pixels_before_pct": 6.985375487688676,
+  "unlabelled_gap_pixels_pct": 0.3460634101941748,
+  "forest_share_pct": 52.50851714495316,
+  "nonforest_share_pct": 47.14541944485266,
+  "reexport_iou_forest": 0.9946043762707149,
+  "reexport_iou_nonforest": 0.9871966800982371,
+  "polygons_before": 41615,
+  "polygons_after": 41870,
+  "params": {
+    "src": "YOLO_Seg_Dataset",
+    "out": "experiments/work/data",
+    "geo_tile": "T21LUH",
+    "block": 5,
+    "frac_val": 0.12,
+    "frac_test": 0.12,
+    "seed": 0,
+    "eps": 0.5
+  }
+}

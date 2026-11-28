@@ -1,0 +1,10 @@
+{
+  "polygons": 41615,
+  "nested_in_other_class": 35385,
+  "nested_in_same_class": 2,
+  "top_level": 6228,
+  "nested_pct": 85.03424246065121,
+  "orig_test_tiles": 20,
+  "orig_test_with_train_neighbour": 17,
+  "orig_locations_in_multiple_splits": 1
+}

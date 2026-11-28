@@ -1,0 +1,163 @@
+{
+  "run": "full_s1",
+  "splits": "spatial",
+  "imgsz": 768,
+  "modules": {
+    "cbam": 4,
+    "brm": 1,
+    "levels": 4,
+    "params_M": 10.184448
+  },
+  "val": {
+    "instance": {
+      "MaskmAP50": 0.5379835761737534,
+      "MaskmAP50_95": 0.28060165434178785,
+      "BoxmAP50": 0.578517149052056,
+      "BoxmAP50_95": 0.32088176648041156
+    },
+    "semantic": {
+      "IoU_Forest": 0.9195865834022924,
+      "Precision_Forest": 0.9581375287703849,
+      "Recall_Forest": 0.9580804572672743,
+      "F1_Forest": 0.9581089921689377,
+      "SmallPatchRecall_Forest": 0.36886938564790916,
+      "SmallPatches_Forest": 3874,
+      "IoU_Non-forest": 0.9154411711893233,
+      "Precision_Non-forest": 0.974893860281241,
+      "Recall_Non-forest": 0.9375438355776168,
+      "F1_Non-forest": 0.9558541238005377,
+      "SmallPatchRecall_Non-forest": 0.3463497453310696,
+      "SmallPatches_Non-forest": 1767,
+      "mIoU": 0.9175138772958078,
+      "PixelAcc": 0.9472839692570183,
+      "Coverage": 0.9798304696512441,
+      "BoundaryF1": 0.7248111593238621,
+      "ForestCoverMAE_pp": 2.7038511663419587,
+      "n_images": 94
+    }
+  },
+  "test": {
+    "instance": {
+      "MaskmAP50": 0.44289964207477056,
+      "MaskmAP50_95": 0.2046161736013489,
+      "BoxmAP50": 0.48364358181281547,
+      "BoxmAP50_95": 0.2509939756130732
+    },
+    "semantic": {
+      "IoU_Forest": 0.9281691878646156,
+      "Precision_Forest": 0.959593107055266,
+      "Recall_Forest": 0.9659209357243861,
+      "F1_Forest": 0.9627466237986437,
+      "SmallPatchRecall_Forest": 0.37681159420289856,
+      "SmallPatches_Forest": 2967,
+      "IoU_Non-forest": 0.8581918844280906,
+      "Precision_Non-forest": 0.9560480914374215,
+      "Recall_Non-forest": 0.8934410047898692,
+      "F1_Non-forest": 0.9236848913396505,
+      "SmallPatchRecall_Non-forest": 0.24430343236227287,
+      "SmallPatches_Non-forest": 3467,
+      "mIoU": 0.8931805361463531,
+      "PixelAcc": 0.9389061414813203,
+      "Coverage": 0.9797287106303189,
+      "BoundaryF1": 0.6448560207312223,
+      "ForestCoverMAE_pp": 3.399780558470185,
+      "n_images": 94
+    }
+  },
+  "test_geo": {
+    "instance": {
+      "MaskmAP50": 0.08688531206321098,
+      "MaskmAP50_95": 0.039832364514395986,
+      "BoxmAP50": 0.08362319457192467,
+      "BoxmAP50_95": 0.045557914917319996
+    },
+    "semantic": {
+      "IoU_Forest": 0.625537319430281,
+      "Precision_Forest": 0.6691069607300023,
+      "Recall_Forest": 0.9057181132255355,
+      "F1_Forest": 0.7696375985382108,
+      "SmallPatchRecall_Forest": 0.653755868544601,
+      "SmallPatches_Forest": 1704,
+      "IoU_Non-forest": 0.761997411953435,
+      "Precision_Non-forest": 0.9871637804645331,
+      "Recall_Non-forest": 0.7696231085003502,
+      "F1_Non-forest": 0.8649245529919911,
+      "SmallPatchRecall_Non-forest": 0.0492091388400703,
+      "SmallPatches_Non-forest": 569,
+      "mIoU": 0.6937673656918579,
+      "PixelAcc": 0.8122109588087496,
+      "Coverage": 0.9592483236519316,
+      "BoundaryF1": 0.4115664584565635,
+      "ForestCoverMAE_pp": 14.017978078270371,
+      "n_images": 40
+    }
+  },
+  "efficiency": {
+    "GFLOPs": 63.229496576,
+    "latency_ms": 35.61441800004104,
+    "FPS": 28.07851584150126,
+    "device": "NVIDIA RTX PRO 4500 Blackwell"
+  },
+  "meta": {
+    "variant": "full",
+    "seed": 1,
+    "name": "full_s1",
+    "data": "experiments\\work\\data\\spatial.yaml",
+    "imgsz": 768,
+    "epochs": 250,
+    "batch": 4,
+    "mask_ratio": 4,
+    "train_minutes": 52.66604599952698,
+    "ultralytics": "8.4.155",
+    "config": {
+      "use_cbam": true,
+      "use_brm": true,
+      "custom_loss": true,
+      "scale": true
+    },
+    "args": {
+      "data": "experiments\\work\\data\\spatial.yaml",
+      "imgsz": 768,
+      "epochs": 250,
+      "batch": 4,
+      "device": "0",
+      "workers": 2,
+      "seed": 1,
+      "deterministic": true,
+      "project": "experiments\\work\\runs_768_spatial",
+      "exist_ok": true,
+      "plots": false,
+      "val": true,
+      "pretrained": true,
+      "fraction": 1.0,
+      "mask_ratio": 4,
+      "overlap_mask": false,
+      "amp": true,
+      "max_det": 1000,
+      "optimizer": "AdamW",
+      "lr0": 0.001,
+      "lrf": 0.01,
+      "cos_lr": true,
+      "weight_decay": 0.0005,
+      "warmup_epochs": 5.0,
+      "patience": 60,
+      "degrees": 90.0,
+      "flipud": 0.5,
+      "fliplr": 0.5,
+      "mosaic": 0.5,
+      "close_mosaic": 30,
+      "copy_paste": 0.3,
+      "copy_paste_mode": "flip",
+      "scale": 0.3,
+      "translate": 0.1,
+      "hsv_h": 0.015,
+      "hsv_s": 0.4,
+      "hsv_v": 0.3,
+      "shear": 0.0,
+      "perspective": 0.0,
+      "mixup": 0.0,
+      "cutmix": 0.0,
+      "erasing": 0.0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+checked spatial768 baseline_s0
+checked spatial768 baseline_s1
+checked spatial768 baseline_s2
+checked spatial768 full_noscale_s0
+checked spatial768 full_s0
+checked spatial768 full_s1
+checked spatial768 full_s2
+checked spatial768 p2_cbam_brm_s0
+checked spatial768 p2_cbam_s0
+checked spatial768 p2_s0
+checked official768 baseline_s0
+checked official768 baseline_s1
+checked official768 baseline_s2
+checked official768 full_s0
+checked official768 full_s1
+checked official768 full_s2
+checked spatial640 baseline_s0
+checked spatial640 baseline_s1
+checked spatial640 baseline_s2
+checked spatial640 full_noscale_s0
+checked spatial640 full_s0
+checked spatial640 full_s1
+checked spatial640 full_s2
+checked spatial640 p2_cbam_brm_s0
+checked spatial640 p2_cbam_s0
+checked spatial640 p2_s0
+
+repaired: 532 values; within 0.05: 532; within 0.3: 532; largest differences (fresh vs stored):
+   0.000  spatial768 p2_s0 val Coverage  97.371 vs 97.371
+   0.000  spatial768 p2_s0 val BoundaryF1  80.068 vs 80.068
+   0.000  spatial768 p2_s0 test_geo F1_Non-forest  92.124 vs 92.124
+   0.000  spatial768 p2_s0 test Coverage  97.276 vs 97.276
+   0.000  spatial768 p2_s0 test BoundaryF1  72.357 vs 72.357
+   0.000  spatial768 p2_cbam_s0 val Coverage  98.002 vs 98.002
+   0.000  spatial768 p2_cbam_s0 val BoundaryF1  80.814 vs 80.814
+   0.000  spatial768 p2_cbam_s0 test Coverage  97.737 vs 97.737
+   0.000  spatial768 p2_cbam_brm_s0 val BoundaryF1  80.371 vs 80.371
+
+original: 532 values; within 0.05: 532; within 0.3: 532; largest differences (fresh vs stored):
+   0.000  spatial768 p2_s0 test F1_Non-forest  93.903 vs 93.903
+   0.000  official768 baseline_s2 val BoundaryF1  75.476 vs 75.476
+   0.000  spatial768 p2_s0 val F1_Non-forest  96.358 vs 96.358
+   0.000  spatial768 p2_s0 test_geo F1_Non-forest  91.861 vs 91.861
+   0.000  spatial768 p2_s0 test Coverage  97.204 vs 97.204
+   0.000  spatial768 p2_s0 test BoundaryF1  68.324 vs 68.324
+   0.000  spatial768 p2_cbam_s0 test_geo F1_Non-forest  93.328 vs 93.328
+   0.000  spatial768 p2_cbam_s0 test BoundaryF1  72.279 vs 72.279
+   0.000  spatial768 p2_cbam_brm_s0 test_geo F1_Non-forest  81.881 vs 81.881
